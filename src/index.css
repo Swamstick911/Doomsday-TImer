@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+    --background: #080c09;
+    --surface: #0d150f;
+    --surface-light: #142019;
+
+    --doom-green: #244c35;
+    --green-light: #477a52;
+
+    --gold: #c6a75e;
+    --gold-muted: #806b3e;
+
+    --text-primary: #eee9dc;
+    --text-secondary: #a1a493;
+    --text-muted: #666e60;
+
+    --border: rgba(198, 167, 94, 0.18);
+    --border-strong: rgba(196, 167, 94 0.38);
+}
