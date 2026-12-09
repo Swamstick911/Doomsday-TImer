@@ -14,12 +14,6 @@ export default function Header() {
                     </span>
                 </div>
             </a>
-
-            <div className='classification'>
-                <LockKeyhole size={13} />
-                <span>CLASSIFIED</span>
-                <span className='classification-level'>07</span>
-            </div>
         </header>
     )
 }
